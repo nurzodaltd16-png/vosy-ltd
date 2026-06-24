@@ -1,0 +1,6 @@
+{
+  "name": "Vose Build Ltd",
+  "description": "Professional corporate website for Vose Build Ltd, a London-based construction, building, and civil engineering contractor, presenting their projects, comprehensive services, credentials, and interactive estimation tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
